@@ -1,0 +1,7 @@
+spring:
+  datasource:
+    # 新增1433端口，解决超时问题
+    url: jdbc:sqlserver://localhost:1433;databaseName=spring_user_db;integratedSecurity=true;encrypt=false;trustServerCertificate=true;loginTimeout=30
+    driver-class-name: com.microsoft.sqlserver.jdbc.SQLServerDriver
+server:
+  port: 8080
